@@ -1,15 +1,11 @@
-# Dataset
-
+Dataset:
 The cleaned flight dataset contains 5,819,079 records from the 2015 US flight dataset.
 
-## Download Cleaned Dataset
-
+Download Cleaned Dataset :
 The cleaned dataset is provided as a compressed ZIP file because of its large size.
-
  https://drive.google.com/file/d/15vuxqYUVq0-aLdlX_DhCvQsLvQgXpfDA/view?usp=drive_link
 
-## File Details
-
+ File Details:
 - File name: `flights_cleaned.csv`
 - Compressed format: ZIP
 - Records: 5,819,079
